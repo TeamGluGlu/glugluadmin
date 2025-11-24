@@ -61,7 +61,7 @@ export default async function ItemsPage() {
   }));
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 pr-8">
       <h1 className="text-2xl font-bold text-gray-900 mt-4">Gestión de Items</h1>
       
       {/* Formulario de creación rápida */}

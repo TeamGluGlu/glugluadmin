@@ -193,7 +193,7 @@ export default function ReportsPage() {
   const old30 = agingLots.filter(l => l.dias_antiguedad > 30 && l.dias_antiguedad <= 60).length;
 
   return (
-    <div className="w-full min-h-screen space-y-6">
+    <div className="w-full min-h-screen space-y-6 pr-8">
       
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mt-10">

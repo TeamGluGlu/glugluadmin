@@ -133,7 +133,7 @@ export default async function Page() {
   ] as const;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 pr-8">
       <h1 className="text-2xl font-bold text-gray-900 mt-10 mb-3">Dashboard</h1>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

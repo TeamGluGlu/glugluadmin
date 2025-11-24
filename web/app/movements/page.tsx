@@ -75,7 +75,7 @@ export default async function MovementsPage({
   }
 
   return (
-    <div className="w-full min-h-screen space-y-6">
+    <div className="w-full min-h-screen space-y-6 pr-8">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mt-10">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Movimientos de Inventario</h1>

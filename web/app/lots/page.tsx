@@ -2,9 +2,8 @@
 import { api } from '@/lib/api';
 import { Filters } from '@/components/Filters';
 import LotForm from '@/components/LotForm';
-import LotsClientTable from '@/components/LotsClientTable'; // <--- Importamos el nuevo componente
+import LotsClientTable from '@/components/LotsClientTable';
 
-// --- (Las interfaces y helper getRowsSafe se quedan igual) ---
 interface RawLot {
   item_id: number;
   item_nombre: string;
@@ -76,7 +75,7 @@ export default async function LotsPage({
   }
 
   return (
-    <div className="w-full min-h-screen space-y-6">
+    <div className="w-full min-h-screen space-y-6 pr-8">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div className="mt-10">
           <h1 className="text-2xl font-bold text-gray-900">Gestión de Lotes</h1>
@@ -106,7 +105,6 @@ export default async function LotsPage({
 
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
         <div className="p-0">
-          {/* Aquí usamos el componente cliente para tener filas clicables */}
           <LotsClientTable rows={rows} />
         </div>
       </div>

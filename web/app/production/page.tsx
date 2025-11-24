@@ -27,7 +27,7 @@ export default function ProductionPage() {
   }, [fetchStats]);
 
   return (
-    <div className="w-full space-y-8">
+    <div className="w-full space-y-8 pr-8">
       {/* Encabezado */}
       <div className="mt-8 mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
